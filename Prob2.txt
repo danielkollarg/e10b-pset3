@@ -1,0 +1,8 @@
+// Daniel Kollar-Gasiewski
+
+Example:
+String newString = null;
+newString.length();
+
+Unchecked exceptions such as the NullPointerException make it easier for the
+programmer to use simpler classes such as Strings.

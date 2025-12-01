@@ -1,0 +1,8 @@
+// Daniel Kollar-Gasiewski
+
+The original loop never exits because i is compared to a.size() which continues
+to grow as elements are added. i and a.size() is being increased one at a time,
+causing i to always be less.
+
+The correct loop to achieve the desired behavior would be
+for (int i = 0; i < a.size(); i += 2) a.add (i, "NOT");
